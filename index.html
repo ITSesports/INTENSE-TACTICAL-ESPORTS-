@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG Mobile Tournament</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">YOUR<span>LOGO</span></div>
+        <div class="prize-badge">PRIZE POOL: 5000 PKR</div>
+    </nav>
+
+    <header class="hero">
+        <h1>GRAND FINALS</h1>
+        <p>Battle for Glory</p>
+        <a href="#register" class="btn-register">REGISTER NOW</a>
+    </header>
+
+    <section class="container">
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>RANK</th>
+                        <th class="text-left">TEAM NAME</th>
+                        <th>WWCD</th>
+                        <th>KILLS</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard-body">
+                    <tr>
+                        <td>01</td>
+                        <td class="team-name">---</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td class="gold-text">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="register" class="registration-form">
+        <h2>TEAM REGISTRATION</h2>
+        <p class="fee-note">Registration Fee: Send to Easypaisa <strong>03302281172</strong></p>
+        
+        <form id="pubgForm">
+            <div class="form-grid">
+                <input type="text" placeholder="Team Name" required>
+                <input type="text" placeholder="Team Leader Name" required>
+                
+                <input type="text" placeholder="P1 In-Game Name" required>
+                <input type="text" placeholder="P1 In-Game ID" required>
+                
+                <input type="text" placeholder="P2 In-Game Name" required>
+                <input type="text" placeholder="P2 In-Game ID" required>
+
+                <input type="text" placeholder="P3 In-Game Name" required>
+                <input type="text" placeholder="P3 In-Game ID" required>
+
+                <input type="text" placeholder="P4 In-Game Name" required>
+                <input type="text" placeholder="P4 In-Game ID" required>
+            </div>
+
+            <div class="payment-section">
+                <input type="text" placeholder="Transaction ID (Easypaisa)" required>
+                <button type="submit" class="submit-btn">VERIFY & JOIN GROUP</button>
+            </div>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
